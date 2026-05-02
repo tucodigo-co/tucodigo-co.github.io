@@ -41,9 +41,9 @@
     </header>
 
     <main>
-      <section class="hero">
+      <section class="hero reveal">
         <div class="container hero-grid">
-          <div>
+          <div class="reveal delay-1">
             <div
               style="
                 display: inline-flex;
@@ -91,7 +91,7 @@
             </p>
             <a class="btn" href="#contact">Solicita una propuesta</a>
           </div>
-          <aside class="palette">
+          <aside class="palette reveal delay-2">
             <h3>Identidad rápida</h3>
             <div class="logo-sample">
               <img src="img/isotipo_tucodigo.png" alt="Isotipo" />
@@ -117,44 +117,44 @@
         </div>
       </section>
 
-      <section id="services" class="container services">
+      <section id="services" class="container services reveal">
         <h2>Servicios</h2>
         <div class="grid">
-          <article>
+          <article class="reveal delay-1">
             <h3>Branding</h3>
             <p>
               Creación de identidad visual: logos, paleta de colores, tipografía
               y manual de marca.
             </p>
           </article>
-          <article>
+          <article class="reveal delay-2">
             <h3>Diseño gráfico</h3>
             <p>
               Piezas digitales y físicas para empresas, campañas y proyectos.
             </p>
           </article>
-          <article>
+          <article class="reveal delay-3">
             <h3>Marketing y contenido digital</h3>
             <p>
               Estrategias en redes sociales, posicionamiento, publicidad online
               y creación de contenido (posts, videos, material interactivo).
             </p>
           </article>
-          <article>
+          <article class="reveal delay-1">
             <h3>Desarrollo tecnológico</h3>
             <p>
               Diseño y programación de páginas web adaptadas, soluciones
               digitales para educación, negocios y emprendimientos.
             </p>
           </article>
-          <article>
+          <article class="reveal delay-2">
             <h3>Educación y formación</h3>
             <p>
               Proyectos educativos, plataformas y tutorías en temas de
               ingeniería de sistemas y tecnología.
             </p>
           </article>
-          <article>
+          <article class="reveal delay-3">
             <h3>Equipo</h3>
             <p>
               Conformado por estudiantes de ingeniería de sistemas: innovación,
@@ -164,29 +164,29 @@
         </div>
       </section>
 
-      <section id="branding" class="container highlight">
+      <section id="branding" class="container highlight reveal">
         <h2>Branding: identidad visual</h2>
         <p>
           Entregamos logo en varios formatos, guía de uso, paleta cromática y
           jerarquía tipográfica para mantener coherencia en todas tus piezas.
         </p>
         <div class="cards">
-          <div class="card">
+          <div class="card reveal delay-1">
             <h4>Logotipo</h4>
             <p>Concepto, variantes y versiones responsive.</p>
           </div>
-          <div class="card">
+          <div class="card reveal delay-2">
             <h4>Manual de marca</h4>
             <p>Reglas de uso, iconografía y ejemplos aplicados.</p>
           </div>
-          <div class="card">
+          <div class="card reveal delay-3">
             <h4>Aplicaciones</h4>
             <p>Piezas digitales y físicas, mockups y plantillas.</p>
           </div>
         </div>
       </section>
 
-      <section id="tech" class="container">
+      <section id="tech" class="container reveal">
         <h2>Desarrollo tecnológico</h2>
         <p>
           Desde landing pages hasta plataformas educativas, construimos
@@ -199,7 +199,7 @@
         </ul>
       </section>
 
-      <section id="education" class="container highlight">
+      <section id="education" class="container highlight reveal">
         <h2>Educación y formación</h2>
         <p>
           Desarrollamos proyectos educativos, recursos y ofrecemos tutorías
@@ -207,7 +207,7 @@
         </p>
       </section>
 
-      <section id="contact" class="container contact">
+      <section id="contact" class="container contact reveal">
         <h2>Contacto</h2>
         <p>
           ¿Listo para empezar? Escríbenos y te respondemos con una propuesta
@@ -240,6 +240,29 @@
           e.preventDefault();
           alert("Gracias — recibimos tu mensaje (demo).");
         });
+
+      const revealItems = document.querySelectorAll(".reveal");
+      const prefersReducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+
+      if (prefersReducedMotion) {
+        revealItems.forEach((item) => item.classList.add("is-visible"));
+      } else {
+        const observer = new IntersectionObserver(
+          (entries, currentObserver) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                currentObserver.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.18, rootMargin: "0px 0px -80px 0px" },
+        );
+
+        revealItems.forEach((item) => observer.observe(item));
+      }
     </script>
   </body>
 </html>
