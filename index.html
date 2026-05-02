@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agencia Creativa y Tecnológica</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand">
+          <div class="logo">
+            <img
+              src="img/isotipo_tucodigo.png"
+              alt="Isotipo Tu Código"
+              class="logo-img"
+            />
+          </div>
+          <div>
+            <h1>Agencia Creativa y Tecnológica</h1>
+            <p class="tag">Diseño • Marketing • Desarrollo • Educación</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <a href="#services">Servicios</a>
+          <a href="#branding">Branding</a>
+          <a href="#tech">Desarrollo</a>
+          <a href="#education">Educación</a>
+          <a href="#contact">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <h2>Combinamos creatividad, tecnología y educación</h2>
+            <p>
+              Somos un equipo de estudiantes de ingeniería de sistemas que crea
+              identidad visual, piezas gráficas, estrategias de marketing y
+              soluciones digitales a medida.
+            </p>
+            <a class="btn" href="#contact">Solicita una propuesta</a>
+          </div>
+          <aside class="palette">
+            <h3>Identidad rápida</h3>
+            <div class="logo-sample">
+              <img src="img/isotipo_tucodigo.png" alt="Isotipo" />
+            </div>
+            <div class="colors">
+              <span style="background: #0b72ff"></span>
+              <span style="background: #ff6b6b"></span>
+              <span style="background: #ffd66b"></span>
+              <span style="background: #2ecc71"></span>
+            </div>
+            <p class="small">
+              Tipografía: Inter. Paleta y logo son personalizables.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="services" class="container services">
+        <h2>Servicios</h2>
+        <div class="grid">
+          <article>
+            <h3>Branding</h3>
+            <p>
+              Creación de identidad visual: logos, paleta de colores, tipografía
+              y manual de marca.
+            </p>
+          </article>
+          <article>
+            <h3>Diseño gráfico</h3>
+            <p>
+              Piezas digitales y físicas para empresas, campañas y proyectos.
+            </p>
+          </article>
+          <article>
+            <h3>Marketing y contenido digital</h3>
+            <p>
+              Estrategias en redes sociales, posicionamiento, publicidad online
+              y creación de contenido (posts, videos, material interactivo).
+            </p>
+          </article>
+          <article>
+            <h3>Desarrollo tecnológico</h3>
+            <p>
+              Diseño y programación de páginas web adaptadas, soluciones
+              digitales para educación, negocios y emprendimientos.
+            </p>
+          </article>
+          <article>
+            <h3>Educación y formación</h3>
+            <p>
+              Proyectos educativos, plataformas y tutorías en temas de
+              ingeniería de sistemas y tecnología.
+            </p>
+          </article>
+          <article>
+            <h3>Equipo</h3>
+            <p>
+              Conformado por estudiantes de ingeniería de sistemas: innovación,
+              conocimiento técnico actualizado y creatividad fresca.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="branding" class="container highlight">
+        <h2>Branding: identidad visual</h2>
+        <p>
+          Entregamos logo en varios formatos, guía de uso, paleta cromática y
+          jerarquía tipográfica para mantener coherencia en todas tus piezas.
+        </p>
+        <div class="cards">
+          <div class="card">
+            <h4>Logotipo</h4>
+            <p>Concepto, variantes y versiones responsive.</p>
+          </div>
+          <div class="card">
+            <h4>Manual de marca</h4>
+            <p>Reglas de uso, iconografía y ejemplos aplicados.</p>
+          </div>
+          <div class="card">
+            <h4>Aplicaciones</h4>
+            <p>Piezas digitales y físicas, mockups y plantillas.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="tech" class="container">
+        <h2>Desarrollo tecnológico</h2>
+        <p>
+          Desde landing pages hasta plataformas educativas, construimos
+          soluciones escalables, seguras y fáciles de mantener.
+        </p>
+        <ul>
+          <li>Diseño UX/UI</li>
+          <li>Desarrollo Frontend y Backend</li>
+          <li>Integraciones y hosting</li>
+        </ul>
+      </section>
+
+      <section id="education" class="container highlight">
+        <h2>Educación y formación</h2>
+        <p>
+          Desarrollamos proyectos educativos, recursos y ofrecemos tutorías
+          especializadas en ingeniería de sistemas.
+        </p>
+      </section>
+
+      <section id="contact" class="container contact">
+        <h2>Contacto</h2>
+        <p>
+          ¿Listo para empezar? Escríbenos y te respondemos con una propuesta
+          personalizada.
+        </p>
+        <form class="contact-form">
+          <input type="text" placeholder="Nombre" required />
+          <input type="email" placeholder="Correo electrónico" required />
+          <input type="text" placeholder="Empresa / Proyecto" />
+          <textarea placeholder="Mensaje" rows="5"></textarea>
+          <button class="btn" type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          © <span id="year"></span> Agencia Creativa y Tecnológica — Hecho por
+          estudiantes de ingeniería de sistemas.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+      document
+        .querySelector(".contact-form")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          alert("Gracias — recibimos tu mensaje (demo).");
+        });
+    </script>
+  </body>
+</html>
